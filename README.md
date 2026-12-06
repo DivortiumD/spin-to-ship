@@ -2,7 +2,7 @@
 <div align="center">
 
 
-<img src="main_menu.webp" alt="Spin to Ship — Main Menu" width="100%">
+<img src="main_menu.png" alt="Spin to Ship — Main Menu" width="100%">
 
 
 # 🎰 SPIN TO SHIP
@@ -35,34 +35,38 @@ The goal is not simply to complete the game, but to develop a deeper understandi
 ---
 
 
+
 ## 📸 Gameplay Preview
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="dialogue.webp" width="100%" alt="Character dialogues">
+      <img src="dialogue.png" width="100%" alt="Character dialogues"><br>
       <b>Meet the team</b><br>
       <sub>Navigate personalities, expectations and workplace dynamics.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="decision.webp" width="100%" alt="Decision-making">
+      <img src="decision.png" width="100%" alt="Decision-making"><br>
       <b>Make meaningful decisions</b><br>
       <sub>Balance priorities and face the consequences of your choices.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="chaos_card.webp" width="100%" alt="Chaos Cards">
+      <img src="chaos_card.png" width="100%" alt="Chaos Cards"><br>
       <b>Expect the unexpected</b><br>
       <sub>Adapt to unpredictable production challenges.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="knowledge.webp" width="100%" alt="Knowledge Base">
+      <img src="knowledge.png" width="100%" alt="Knowledge Base"><br>
       <b>Learn by playing</b><br>
       <sub>Explore 35 educational diagrams and export learning materials to PDF.</sub>
     </td>
   </tr>
 </table>
+
+---
+
 
 ---
 
