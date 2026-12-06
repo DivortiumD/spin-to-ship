@@ -14,7 +14,13 @@
 **Build the game. Lead the team. Survive the deadline.**
 
 
-[![PLAY NOW](https://img.shields.io/badge/▶_PLAY_NOW-D9A441?style=for-the-badge&logoColor=white)](https://spin-to-ship.pages.dev/)
+
+<p align="center">
+  <a href="https://spin-to-ship.pages.dev/">
+    <img src="./play-now-button.svg" alt="Play Spin to Ship" width="520">
+  </a>
+</p>
+
 
 **Free to play · No installation · No registration**
 
