@@ -1,6 +1,10 @@
 
 <div align="center">
 
+
+<img src="main_menu.webp" alt="Spin to Ship — Main Menu" width="100%">
+
+
 # 🎰 SPIN TO SHIP
 
 ### The Game Behind the Game
@@ -29,6 +33,39 @@ Every decision matters. Every deadline has consequences. Every character has a p
 The goal is not simply to complete the game, but to develop a deeper understanding of how games are actually built and shipped.
 
 ---
+
+
+## 📸 Gameplay Preview
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="dialogue.webp" width="100%" alt="Character dialogues">
+      <b>Meet the team</b><br>
+      <sub>Navigate personalities, expectations and workplace dynamics.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="decision.webp" width="100%" alt="Decision-making">
+      <b>Make meaningful decisions</b><br>
+      <sub>Balance priorities and face the consequences of your choices.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="chaos_card.webp" width="100%" alt="Chaos Cards">
+      <b>Expect the unexpected</b><br>
+      <sub>Adapt to unpredictable production challenges.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="knowledge.webp" width="100%" alt="Knowledge Base">
+      <b>Learn by playing</b><br>
+      <sub>Explore 35 educational diagrams and export learning materials to PDF.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 
 ## ✨ Game at a Glance
 
