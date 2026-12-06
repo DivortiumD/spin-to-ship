@@ -1,0 +1,46 @@
+
+<svg width="520" height="130" viewBox="0 0 520 130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#591A83"/>
+      <stop offset="50%" stop-color="#35134F"/>
+      <stop offset="100%" stop-color="#240D38"/>
+    </linearGradient>
+
+    <linearGradient id="gold">
+      <stop offset="0%" stop-color="#D9A441"/>
+      <stop offset="50%" stop-color="#FFE5A0"/>
+      <stop offset="100%" stop-color="#D9A441"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect x="10" y="10" width="500" height="110"
+        rx="15" fill="none"
+        stroke="#B044FF" stroke-width="10"
+        filter="url(#glow)"/>
+
+  <rect x="10" y="10" width="500" height="110"
+        rx="15" fill="url(#purple)"
+        stroke="url(#gold)" stroke-width="4"/>
+
+  <rect x="17" y="17" width="486" height="96"
+        rx="10" fill="none"
+        stroke="#D9A441" stroke-width="1"
+        opacity="0.65"/>
+
+  <path d="M92 44 L92 86 L129 65 Z"
+        fill="#F6D77A"/>
+
+  <text x="281" y="65"
+        dominant-baseline="central"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="48"
+        font-weight="900"
+        letter-spacing="2"
+        fill="#FFF3C9">PLAY NOW</text>
+</svg>
