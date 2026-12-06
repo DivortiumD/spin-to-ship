@@ -2,7 +2,9 @@
 <div align="center">
 
 
-<img src="main_menu.png" alt="Spin to Ship — Main Menu" width="100%">
+
+<img src="spin-to-ship-social-preview.jpg" alt="Spin to Ship — Official Artwork" width="100%">
+
 
 
 # 🎰 SPIN TO SHIP
