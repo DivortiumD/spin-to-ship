@@ -13,6 +13,12 @@
 
 **Build the game. Lead the team. Survive the deadline.**
 
+
+[![PLAY NOW](https://img.shields.io/badge/▶_PLAY_NOW-D9A441?style=for-the-badge&logoColor=white)](https://spin-to-ship.pages.dev/)
+
+**Free to play · No installation · No registration**
+
+
 ![Version](https://img.shields.io/badge/Version-0.17-D9A441?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/Genre-Educational_Visual_Novel-172036?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Browser-3FD8C9?style=for-the-badge)
